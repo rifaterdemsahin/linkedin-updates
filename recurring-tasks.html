@@ -41,7 +41,7 @@
 
     <header class="card">
       <h1>🔁 Recurring LinkedIn Tasks</h1>
-      <p class="muted">Four tasks: the Sunday Cohort, the Thursday meetup at Venture Café London, posts from the Skool board, and tech posts. All times are London time.</p>
+      <p class="muted">Five tasks: the Sunday Cohort, the Thursday meetup at Venture Café London, posts from the Skool board, tech posts, and Cambridge workshop invitations. All times are London time.</p>
     </header>
 
     <section class="card">
@@ -77,6 +77,39 @@
       <h2>🔧 Tech posts: Root Cause Analysis with AI (RT-04)</h2>
       <p class="muted" style="margin-bottom:.8rem">Ten ways to do RCA, each with a prompt to copy. Thursdays at 8:30am.</p>
       <div id="rca">Loading posts…</div>
+    </section>
+
+    <section class="card" id="cambridge">
+      <h2>🎓 Cambridge workshop invitations (RT-05)</h2>
+      <p class="muted">Wednesday 23 December, 6–8pm, Hills Road Sixth Form College. <a href="https://www.linkedin.com/in/mariannanechypor/">Marianna Nechypor</a> is supporting the event and answers questions. <a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/CAMBRIDGE_EVENT_SPEC.md">Read the spec</a></p>
+      <pre id="msg-cam">Hi everyone 👋
+
+You are all in or near Cambridge, so I would love to see you at our hands-on workshop, Build Your Own AI Agents.
+
+📅 Wednesday 23 December, 6–8pm
+📍 Hills Road Sixth Form College, CB2 8PE
+💻 Bring a laptop and an idea or a task you would like help with
+🎟️ £20, 24 seats: https://www.eventbrite.co.uk/e/cambridge-ai-academy-build-your-own-ai-agents-tickets-2003566080080
+
+Marianna Nechypor is in this chat and will be there on the night to support you. Please ask her anything, here or on her profile: https://www.linkedin.com/in/mariannanechypor/
+
+The workshop is part of a 10-module series that goes from one AI agent to a whole team of them:
+
+1️⃣ What an AI agent is: brain, memory and tools
+2️⃣ Why several terminals are not a team
+3️⃣ Temporary helpers: sub-agents for parallel jobs
+4️⃣ Permanent agents with their own folder and identity
+5️⃣ A chain of command: departments and delegation
+6️⃣ Mixing different AI models and tools
+7️⃣ Live build: a content and CRM setup
+8️⃣ Growing the team, with shared project memory
+9️⃣ Agents working live: @ mentions and meetings
+🔟 What it costs: one project or a whole agent team
+
+Each module stands alone, so you can start with any of them. More here: https://www.cambridgeaiacademy.co.uk/curriculum
+
+Who would like to come?</pre>
+      <button data-copy="msg-cam">Copy message</button>
     </section>
 
     <section class="card">
@@ -216,11 +249,11 @@ Coming along? Comment and come say hello 👇
     showPosts('skool', 'skool-posts.json', 'skool-board-posts.md');
     showPosts('rca', 'rca-posts.json', 'rca-posts.md');
 
-    document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    document.querySelectorAll('[data-copy]').forEach(b => { const label = b.textContent; b.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent); b.textContent = 'Copied'; }
       catch { b.textContent = 'Select the text and copy it'; }
-      setTimeout(() => b.textContent = 'Copy post', 2000);
-    }));
+      setTimeout(() => b.textContent = label, 2000);
+    }); });
   </script>
 </body>
 </html>

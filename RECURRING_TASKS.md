@@ -6,6 +6,7 @@ Posts that go out on [Erdem's LinkedIn](https://www.linkedin.com/in/rifaterdemsa
 | :--- | :--- | :--- | :--- | :--- |
 | RT-01 | Promote the Sunday Cohort | Sundays, 1:30–2:30pm, online | Friday 8:30am | [sunday-cohort.md](recurring/sunday-cohort.md) |
 | RT-02 | Promote the Thursday meetup at Venture Café London | Thursdays, 6–9pm, 1 Triton Square | Tuesday 8:30am | [thursday-venture-cafe.md](recurring/thursday-venture-cafe.md) |
+| RT-03 | Share posts from the Skool public board | [Delivery Pilot board](https://www.skool.com/delivery-pilot-8938) | Mon and Wed 8:30am, on empty dates | [20 posts](recurring/skool-board-posts.md), [spec](recurring/SKOOL_BOARD_SPEC.md) |
 
 Post times are a starting proposal. Change them in `recurring/next_events.py` and in this table.
 

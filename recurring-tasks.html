@@ -28,6 +28,9 @@
     button { background:var(--accent-emerald); color:#04120c; border:0; border-radius:8px; padding:.55rem 1rem; font:inherit; font-weight:700; font-size:.88rem; cursor:pointer; }
     .search-close-btn { background:transparent; color:var(--text-muted); }
     ol, ul { padding-left:1.3rem; } li { margin-bottom:.45rem; }
+    details { border-bottom:1px solid var(--card-border); padding:.65rem 0; }
+    summary { cursor:pointer; overflow-wrap:anywhere; }
+    summary b { display:inline-block; min-width:7.5rem; font-weight:600; }
     .skip { color:var(--accent-amber); font-weight:600; }
     .ok { color:var(--accent-emerald); font-weight:600; }
   </style>
@@ -38,7 +41,7 @@
 
     <header class="card">
       <h1>🔁 Recurring LinkedIn Tasks</h1>
-      <p class="muted">Two posts every week: the Sunday Cohort, and the Thursday meetup at Venture Café London. All times are London time.</p>
+      <p class="muted">Three tasks: the Sunday Cohort, the Thursday meetup at Venture Café London, and posts from the Skool board. All times are London time.</p>
     </header>
 
     <section class="card">
@@ -63,6 +66,12 @@
         <button data-copy="post-thu">Copy post</button>
       </section>
     </div>
+
+    <section class="card">
+      <h2>📌 Skool board posts (RT-03)</h2>
+      <p class="muted" style="margin-bottom:.8rem">One post from the <a href="https://www.skool.com/delivery-pilot-8938">Delivery Pilot board</a> at a time, 8:30am on Mondays and Wednesdays with nothing else scheduled.</p>
+      <div id="skool">Loading posts…</div>
+    </section>
 
     <section class="card">
       <h2>Monday routine, about 10 minutes</h2>
@@ -100,6 +109,8 @@
         <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/SPEC.md">Spec: how to run it</a></li>
         <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/sunday-cohort.md">Sunday Cohort template</a></li>
         <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/thursday-venture-cafe.md">Thursday Venture Café template</a></li>
+        <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/SKOOL_BOARD_SPEC.md">Spec: Skool board posts</a></li>
+        <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/skool-board-posts.md">All 20 Skool board posts</a></li>
         <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/POST_LOG.md">Post log with results</a></li>
       </ul>
     </section>
@@ -178,6 +189,23 @@ Not a member yet? https://www.skool.com/delivery-pilot-8938/about
 Coming along? Comment and come say hello 👇
 
 #London #AI #DeliveryPilot`;
+
+    (async () => {
+      const box = document.getElementById('skool');
+      try {
+        const posts = await (await fetch('recurring/skool-posts.json')).json();
+        box.textContent = '';
+        posts.forEach(x => {
+          const d = document.createElement('details'), s = document.createElement('summary');
+          const day = document.createElement('b'); day.textContent = short(new Date(x.date + 'T00:00:00Z'));
+          const st = document.createElement('span'); st.className = x.status === 'awaiting approval' ? 'skip' : 'ok'; st.textContent = ' · ' + x.status;
+          s.append(day, x.title, st);
+          const pre = document.createElement('pre'); pre.textContent = x.text;
+          const a = document.createElement('a'); a.href = x.url; a.textContent = 'Open on Skool';
+          d.append(s, pre, a); box.append(d);
+        });
+      } catch { box.innerHTML = '<a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/skool-board-posts.md">See the posts on GitHub</a>'; }
+    })();
 
     document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent); b.textContent = 'Copied'; }

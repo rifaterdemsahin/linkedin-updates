@@ -89,6 +89,12 @@ Profiles and CV variants are scored out of 100 across 5 weighted contracting cri
 
 ---
 
+## 🔁 Recurring LinkedIn Tasks
+
+Weekly posts promoting the Sunday Cohort and the Thursday Venture Café London meetup: [task list](RECURRING_TASKS.md) · [how-to spec](recurring/SPEC.md) · [post log](recurring/POST_LOG.md)
+
+---
+
 ## 📂 Repository File Structure
 
 ```
@@ -113,6 +119,8 @@ Profiles and CV variants are scored out of 100 across 5 weighted contracting cri
 ├── nav.css                    # 🎨 Shared Navigation & Modal Styling
 ├── CONTRACTING_PLAYBOOK.md    # 📘 Markdown Playbook Source
 ├── CV_ANALYSIS.md             # 🔍 Forensic 29-page CV Audit Document
+├── RECURRING_TASKS.md         # 🔁 Weekly LinkedIn post tasks
+├── recurring/                 # 🔁 Spec, post templates, log & date helper
 ├── UPDATES.md                 # 📝 Profile Revision Changelog
 └── README.md                  # 📖 Project Overview & Live Links
 ```

@@ -17,6 +17,7 @@ function renderSharedNav() {
     { href: 'profiles.html', label: '👥 Profiles & Scores', id: 'profiles.html' },
     { href: 'skills-gaps.html', label: '💡 Skills Gaps', id: 'skills-gaps.html' },
     { href: 'recurring-tasks.html', label: '🔁 Recurring', id: 'recurring-tasks.html' },
+    { href: 'schedule.html', label: '🗓️ Schedule', id: 'schedule.html' },
     { href: 'todos.html', label: '✅ Todos', id: 'todos.html' },
     { href: 'playbook.html', label: '📖 Playbook', id: 'playbook.html' },
     { href: 'dictionary.html', label: '📚 Dictionary', id: 'dictionary.html' },
@@ -71,6 +72,7 @@ function renderSharedNav() {
 
 // Search Index
 const searchableItems = [
+  { title: "LinkedIn Posting Schedule", category: "Schedule", url: "schedule.html", desc: "Every planned LinkedIn post by date, with status." },
   { title: "Recurring LinkedIn Tasks", category: "Recurring", url: "recurring-tasks.html", desc: "Weekly posts: Sunday Cohort and Thursday Venture Café London meetup." },
   { title: "Self-Learning AI & AGI Systems Mastery", category: "Self-Learning", url: "self-learning.html", desc: "Autonomous self-reflection, STaR/GRPO reasoning loops, Voyager skill synthesis, DSPy." },
   { title: "STaR & GRPO Reinforcement Loops", category: "Self-Learning", url: "self-learning.html#architectures", desc: "Self-Taught Reasoner and Group Relative Policy Optimization self-improvement." },

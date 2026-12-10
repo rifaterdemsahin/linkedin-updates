@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkedIn Posting Schedule | LinkedIn OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="nav.css">
+  <style>
+    :root { --bg:#090d16; --card-bg:rgba(18,24,38,.88); --card-border:rgba(255,255,255,.08); --accent-blue:#38bdf8; --accent-emerald:#10b981; --accent-amber:#f59e0b; --text-main:#f1f5f9; --text-muted:#94a3b8; --code-bg:#030712; --radius:14px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text-main); font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif; line-height:1.6; min-height:100vh; padding:1.5rem 1.5rem 5rem; }
+    .container { max-width:1080px; margin:0 auto; }
+    a { color:var(--accent-blue); }
+    .card { background:var(--card-bg); border:1px solid var(--card-border); border-radius:var(--radius); padding:1.5rem; margin-bottom:1.5rem; }
+    h1 { font-size:2rem; font-weight:800; letter-spacing:-.02em; line-height:1.2; margin-bottom:.5rem; }
+    h2 { font-size:1.25rem; margin-bottom:.9rem; }
+    .muted { color:var(--text-muted); }
+    .scroll { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.92rem; }
+    th, td { text-align:left; padding:.65rem .75rem; border-bottom:1px solid var(--card-border); vertical-align:top; }
+    th { color:var(--text-muted); font-weight:600; white-space:nowrap; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr)); gap:1.5rem; margin-bottom:1.5rem; }
+    .grid .card { margin:0; min-width:0; }
+    pre { background:var(--code-bg); border:1px solid var(--card-border); border-radius:10px; padding:1rem; margin:1rem 0; white-space:pre-wrap; overflow-wrap:anywhere; font-family:'JetBrains Mono',monospace; font-size:.8rem; }
+    button { background:var(--accent-emerald); color:#04120c; border:0; border-radius:8px; padding:.55rem 1rem; font:inherit; font-weight:700; font-size:.88rem; cursor:pointer; }
+    .search-close-btn { background:transparent; color:var(--text-muted); }
+    ol, ul { padding-left:1.3rem; } li { margin-bottom:.45rem; }
+    details { border-bottom:1px solid var(--card-border); padding:.65rem 0; }
+    summary { cursor:pointer; overflow-wrap:anywhere; }
+    summary b { display:inline-block; min-width:7.5rem; font-weight:600; }
+    .skip { color:var(--accent-amber); font-weight:600; }
+    .ok { color:var(--accent-emerald); font-weight:600; }
+      .filters { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1rem; }
+    .filters button { background:rgba(255,255,255,.06); color:var(--text-muted); border:1px solid var(--card-border); }
+    .filters button[aria-pressed="true"] { background:rgba(56,189,248,.14); color:var(--accent-blue); border-color:rgba(56,189,248,.35); }
+    td:first-child, td:last-child { white-space:nowrap; }
+    tr.off { opacity:.55; }
+    @media (max-width:600px) { th, td { padding:.55rem .4rem; font-size:.85rem; } td:last-child { white-space:normal; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div id="shared-nav-container"></div>
+    <header class="card">
+      <h1>🗓️ LinkedIn Posting Schedule</h1>
+      <p class="muted">What goes out on <a href="https://www.linkedin.com/in/rifaterdemsahin/">Erdem's LinkedIn</a> for the <a href="https://www.skool.com/delivery-pilot-8938">Delivery Pilot community</a>, to 17 April 2027. All times are London time.</p>
+      <p id="counts" style="margin-top:.8rem"></p>
+      <div class="filters" id="filters"></div>
+    </header>
+    <div id="months">Loading schedule…</div>
+    <p class="muted"><a href="recurring-tasks.html">How these posts are made</a> · <a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/SCHEDULE.md">This schedule on GitHub</a></p>
+  </div>
+  <script src="nav.js"></script>
+  <script>
+    const fmt = (d, o) => new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', ...o }).format(new Date(d + 'T00:00:00Z'));
+    const el = (t, p = {}, ...kids) => { const e = Object.assign(document.createElement(t), p); e.append(...kids); return e; };
+    const ICON = { 'Sunday Cohort': '🌐', 'Venture Café London': '🏢', 'Skool board': '📌' };
+    (async () => {
+      const months = document.getElementById('months');
+      let rows;
+      try { rows = await (await fetch('recurring/schedule.json')).json(); }
+      catch { months.innerHTML = '<a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/SCHEDULE.md">See the schedule on GitHub</a>'; return; }
+      const n = s => rows.filter(r => r.status === s).length;
+      document.getElementById('counts').textContent = [['posted', 'posted'], ['scheduled', 'scheduled on LinkedIn'], ['awaiting approval', 'awaiting approval'], ['to schedule', 'to schedule later']].filter(([s]) => n(s)).map(([s, l]) => n(s) + ' ' + l).join(' · ');
+      let pick = 'All';
+      const bar = document.getElementById('filters');
+      ['All', ...Object.keys(ICON)].forEach(k => bar.append(el('button', { textContent: k, onclick: () => { pick = k; draw(); } })));
+      function draw() {
+        [...bar.children].forEach(b => b.setAttribute('aria-pressed', b.textContent === pick));
+        months.textContent = '';
+        const groups = new Map();
+        rows.filter(r => pick === 'All' || r.task === pick).forEach(r => { const k = r.date.slice(0, 7); groups.set(k, [...(groups.get(k) || []), r]); });
+        groups.forEach((list, k) => {
+          const body = el('tbody');
+          list.forEach(r => {
+            const title = r.url ? el('a', { href: r.url, textContent: r.title }) : r.title;
+            const good = r.status === 'posted' || r.status === 'scheduled';
+            body.append(el('tr', { className: r.status === 'skipped' ? 'off' : '' },
+              el('td', {}, fmt(r.date, { weekday: 'short', day: 'numeric', month: 'short' }) + (r.time ? ', ' + r.time : '')),
+              el('td', {}, ICON[r.task] + ' ' + r.task, el('br'), title),
+              el('td', {}, el('span', { className: good ? 'ok' : 'skip', textContent: r.status }))));
+          });
+          months.append(el('section', { className: 'card' }, el('h2', { textContent: fmt(k + '-01', { month: 'long', year: 'numeric' }) }), el('table', {}, body)));
+        });
+      }
+      draw();
+    })();
+  </script>
+</body>
+</html>

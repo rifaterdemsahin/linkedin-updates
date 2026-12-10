@@ -20,6 +20,7 @@
 | 👥 **Scored Profiles** | 5-dimension algorithmic scoring engine evaluating exported CVs & benchmark profiles | [https://rifaterdemsahin.github.io/linkedin-updates/profiles.html](https://rifaterdemsahin.github.io/linkedin-updates/profiles.html) |
 | 💡 **2026 Skills Gaps** | Forensic audit across reasoning tokens, Evals CI/CD, multi-agent swarms, and vLLM | [https://rifaterdemsahin.github.io/linkedin-updates/skills-gaps.html](https://rifaterdemsahin.github.io/linkedin-updates/skills-gaps.html) |
 | 🔁 **Recurring Tasks** | Weekly LinkedIn posts for the Sunday Cohort and Venture Café London | [https://rifaterdemsahin.github.io/linkedin-updates/recurring-tasks.html](https://rifaterdemsahin.github.io/linkedin-updates/recurring-tasks.html) |
+| 🗓️ **Posting Schedule** | Every planned LinkedIn post by date, with status ([Markdown](SCHEDULE.md)) | [https://rifaterdemsahin.github.io/linkedin-updates/schedule.html](https://rifaterdemsahin.github.io/linkedin-updates/schedule.html) |
 | ✅ **Interactive Todos** | Browser-persisted (`localStorage`) transformation task board with progress bar | [https://rifaterdemsahin.github.io/linkedin-updates/todos.html](https://rifaterdemsahin.github.io/linkedin-updates/todos.html) |
 
 ---

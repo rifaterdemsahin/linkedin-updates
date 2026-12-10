@@ -64,7 +64,7 @@ All steps were run on 10 Dec 2026. To post immediately, skip steps 4–8 and cli
 
 ### 6. Log it
 
-Add a row to [POST_LOG.md](POST_LOG.md). One post per event per week: if that date already has a row, stop.
+Add a row to [POST_LOG.md](POST_LOG.md), then run `python3 recurring/build_schedule.py` to refresh the [schedule](../SCHEDULE.md) and its [page](https://rifaterdemsahin.github.io/linkedin-updates/schedule.html). One post per event per week: if that date already has a row, stop.
 
 ## When something goes wrong
 

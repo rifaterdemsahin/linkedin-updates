@@ -1,0 +1,466 @@
+[
+ {
+  "date": "2026-12-10",
+  "time": "10:32",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 10 Dec",
+  "status": "posted",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536739461204983808/"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 13 Dec",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2026-12-14",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Sude passed her Claude exam",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/officially-a-claude-certified-developer"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 17 Dec",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2026-12-16",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Free Claude exam entry until 31 December",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/anthropic-partner-offer-claude-exam-entry-until-end-of-december"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 20 Dec",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2026-12-22",
+  "time": "",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 24 Dec",
+  "status": "skipped",
+  "url": ""
+ },
+ {
+  "date": "2026-12-23",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Bora launched asca",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/agent-supply-chain-auditor-asca"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 27 Dec",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2026-12-29",
+  "time": "",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 31 Dec",
+  "status": "skipped",
+  "url": ""
+ },
+ {
+  "date": "2026-12-30",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "One promise for the new year",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/become-the-person-who-does-what-they-say-they-will-do"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 3 Jan",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-01-05",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 7 Jan",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-01-06",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Ship something in 14 days",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/delivery-pilot-pick-your-track-and-ship"
+ },
+ {
+  "date": "2027-01-08",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 10 Jan",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-01-11",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Whitepaper: certification is step zero",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/whitepaper-how-we-reach-agi-why-certification-is-step-zero"
+ },
+ {
+  "date": "2027-01-12",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 14 Jan",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-01-13",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Evals instead of vibe checks",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/why-use-evals-test-driven-development-tdd-for-llm-production"
+ },
+ {
+  "date": "2027-01-15",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 17 Jan",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-01-18",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Sude measured what others guess",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/grain-answering-which-chunking-strategy-is-actually-best-with-measurement-instead-of-guessing"
+ },
+ {
+  "date": "2027-01-19",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 21 Jan",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-01-20",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Choosing a multi-agent pattern",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/stop-guessing-your-multi-agent-architecture-cohort"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 24 Jan",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-01-25",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Cheuk Ho's hackathon win",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/celebrating-cheuk-hos-3k-anthropic-hackathon-win"
+ },
+ {
+  "date": "2027-01-26",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 28 Jan",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-01-27",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "What happens behind the chat box",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/api-mechanics-message-architecture-cohort-topic"
+ },
+ {
+  "date": "2027-01-29",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 31 Jan",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-02-01",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Why vectors matter",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/semantic-seach-and-vectors-why-they-matter-cohort"
+ },
+ {
+  "date": "2027-02-02",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 4 Feb",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-02-03",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "What a Delivery Pilot is",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/what-a-delivery-pilot-is-and-why-the-future-needs-us"
+ },
+ {
+  "date": "2027-02-05",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 7 Feb",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-02-08",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "A free business to take and run",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/reverse-engineer-videos-a-free-business-you-can-take-and-run"
+ },
+ {
+  "date": "2027-02-09",
+  "time": "",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 11 Feb",
+  "status": "skipped",
+  "url": ""
+ },
+ {
+  "date": "2027-02-10",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Sharp AI video with code",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/stop-fighting-generative-video-models-over-text"
+ },
+ {
+  "date": "2027-02-12",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 14 Feb",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-02-16",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 18 Feb",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-02-17",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Sude's second brain is live",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/its-live-my-second-brain-now-has-a-public-face"
+ },
+ {
+  "date": "2027-02-19",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 21 Feb",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-02-22",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Google Chat as an AI harness",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/turning-google-chat-into-a-lightweight-ai-harness-via-event-router"
+ },
+ {
+  "date": "2027-02-23",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 25 Feb",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-02-24",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "The Pilot Wall",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/the-pilot-wall-whos-shipped"
+ },
+ {
+  "date": "2027-02-26",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 28 Feb",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-03-01",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Multi-model AI in a London bank",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/can-you-run-a-multi-model-ai-stack-in-london-banking-claude-deepseek-via-deepinfra"
+ },
+ {
+  "date": "2027-03-02",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 4 Mar",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-03-03",
+  "time": "08:30",
+  "task": "Skool board",
+  "title": "Share your work",
+  "status": "awaiting approval",
+  "url": "https://www.skool.com/delivery-pilot-8938/assignment-hub"
+ },
+ {
+  "date": "2027-03-05",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 7 Mar",
+  "status": "scheduled",
+  "url": ""
+ },
+ {
+  "date": "2027-03-09",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 11 Mar",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-03-12",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 14 Mar",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-03-16",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 18 Mar",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-03-19",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 21 Mar",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-03-23",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 25 Mar",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-03-26",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 28 Mar",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-03-30",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 1 Apr",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-04-02",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 4 Apr",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-04-06",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 8 Apr",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-04-09",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 11 Apr",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-04-13",
+  "time": "08:30",
+  "task": "Venture Café London",
+  "title": "For the event on Thu 15 Apr",
+  "status": "to schedule",
+  "url": ""
+ },
+ {
+  "date": "2027-04-16",
+  "time": "08:30",
+  "task": "Sunday Cohort",
+  "title": "For the event on Sun 18 Apr",
+  "status": "to schedule",
+  "url": ""
+ }
+]

@@ -40,6 +40,14 @@
   "url": "https://www.skool.com/delivery-pilot-8938/anthropic-partner-offer-claude-exam-entry-until-end-of-december"
  },
  {
+  "date": "2026-12-17",
+  "time": "08:30",
+  "task": "Tech: RCA",
+  "title": "RCA: The 5 Whys",
+  "status": "scheduled",
+  "url": "https://www.skool.com/delivery-pilot-8938/about"
+ },
+ {
   "date": "2026-12-18",
   "time": "08:30",
   "task": "Sunday Cohort",
@@ -112,6 +120,14 @@
   "url": "https://www.skool.com/delivery-pilot-8938/delivery-pilot-pick-your-track-and-ship"
  },
  {
+  "date": "2027-01-07",
+  "time": "08:30",
+  "task": "Tech: RCA",
+  "title": "RCA: The fishbone diagram",
+  "status": "scheduled",
+  "url": "https://www.skool.com/delivery-pilot-8938/about"
+ },
+ {
   "date": "2027-01-08",
   "time": "08:30",
   "task": "Sunday Cohort",
@@ -142,6 +158,14 @@
   "title": "Evals instead of vibe checks",
   "status": "awaiting approval",
   "url": "https://www.skool.com/delivery-pilot-8938/why-use-evals-test-driven-development-tdd-for-llm-production"
+ },
+ {
+  "date": "2027-01-14",
+  "time": "08:30",
+  "task": "Tech: RCA",
+  "title": "RCA: Start with the timeline",
+  "status": "scheduled",
+  "url": "https://www.skool.com/delivery-pilot-8938/about"
  },
  {
   "date": "2027-01-15",
@@ -176,6 +200,14 @@
   "url": "https://www.skool.com/delivery-pilot-8938/stop-guessing-your-multi-agent-architecture-cohort"
  },
  {
+  "date": "2027-01-21",
+  "time": "08:30",
+  "task": "Tech: RCA",
+  "title": "RCA: What changed?",
+  "status": "scheduled",
+  "url": "https://www.skool.com/delivery-pilot-8938/about"
+ },
+ {
   "date": "2027-01-22",
   "time": "08:30",
   "task": "Sunday Cohort",
@@ -206,6 +238,14 @@
   "title": "What happens behind the chat box",
   "status": "awaiting approval",
   "url": "https://www.skool.com/delivery-pilot-8938/api-mechanics-message-architecture-cohort-topic"
+ },
+ {
+  "date": "2027-01-28",
+  "time": "08:30",
+  "task": "Tech: RCA",
+  "title": "RCA: The fault tree",
+  "status": "scheduled",
+  "url": "https://www.skool.com/delivery-pilot-8938/about"
  },
  {
   "date": "2027-01-29",
@@ -240,6 +280,14 @@
   "url": "https://www.skool.com/delivery-pilot-8938/what-a-delivery-pilot-is-and-why-the-future-needs-us"
  },
  {
+  "date": "2027-02-04",
+  "time": "08:30",
+  "task": "Tech: RCA",
+  "title": "RCA: Blameless by design",
+  "status": "scheduled",
+  "url": "https://www.skool.com/delivery-pilot-8938/about"
+ },
+ {
   "date": "2027-02-05",
   "time": "08:30",
   "task": "Sunday Cohort",
@@ -272,6 +320,14 @@
   "url": "https://www.skool.com/delivery-pilot-8938/stop-fighting-generative-video-models-over-text"
  },
  {
+  "date": "2027-02-11",
+  "time": "08:30",
+  "task": "Tech: RCA",
+  "title": "RCA: There is rarely just one cause",
+  "status": "scheduled",
+  "url": "https://www.skool.com/delivery-pilot-8938/about"
+ },
+ {
   "date": "2027-02-12",
   "time": "08:30",
   "task": "Sunday Cohort",
@@ -294,6 +350,14 @@
   "title": "Sude's second brain is live",
   "status": "awaiting approval",
   "url": "https://www.skool.com/delivery-pilot-8938/its-live-my-second-brain-now-has-a-public-face"
+ },
+ {
+  "date": "2027-02-18",
+  "time": "08:30",
+  "task": "Tech: RCA",
+  "title": "RCA: Prove yourself wrong",
+  "status": "scheduled",
+  "url": "https://www.skool.com/delivery-pilot-8938/about"
  },
  {
   "date": "2027-02-19",
@@ -328,6 +392,14 @@
   "url": "https://www.skool.com/delivery-pilot-8938/the-pilot-wall-whos-shipped"
  },
  {
+  "date": "2027-02-25",
+  "time": "08:30",
+  "task": "Tech: RCA",
+  "title": "RCA: When the AI is what failed",
+  "status": "scheduled",
+  "url": "https://www.skool.com/delivery-pilot-8938/about"
+ },
+ {
   "date": "2027-02-26",
   "time": "08:30",
   "task": "Sunday Cohort",
@@ -358,6 +430,14 @@
   "title": "Share your work",
   "status": "awaiting approval",
   "url": "https://www.skool.com/delivery-pilot-8938/assignment-hub"
+ },
+ {
+  "date": "2027-03-04",
+  "time": "08:30",
+  "task": "Tech: RCA",
+  "title": "RCA: Make the fix stick",
+  "status": "scheduled",
+  "url": "https://www.skool.com/delivery-pilot-8938/about"
  },
  {
   "date": "2027-03-05",

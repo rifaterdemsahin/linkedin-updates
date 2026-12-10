@@ -41,7 +41,7 @@
 
     <header class="card">
       <h1>🔁 Recurring LinkedIn Tasks</h1>
-      <p class="muted">Three tasks: the Sunday Cohort, the Thursday meetup at Venture Café London, and posts from the Skool board. All times are London time.</p>
+      <p class="muted">Four tasks: the Sunday Cohort, the Thursday meetup at Venture Café London, posts from the Skool board, and tech posts. All times are London time.</p>
     </header>
 
     <section class="card">
@@ -71,6 +71,12 @@
       <h2>📌 Skool board posts (RT-03)</h2>
       <p class="muted" style="margin-bottom:.8rem">One post from the <a href="https://www.skool.com/delivery-pilot-8938">Delivery Pilot board</a> at a time, 8:30am on Mondays and Wednesdays with nothing else scheduled.</p>
       <div id="skool">Loading posts…</div>
+    </section>
+
+    <section class="card">
+      <h2>🔧 Tech posts: Root Cause Analysis with AI (RT-04)</h2>
+      <p class="muted" style="margin-bottom:.8rem">Ten ways to do RCA, each with a prompt to copy. Thursdays at 8:30am.</p>
+      <div id="rca">Loading posts…</div>
     </section>
 
     <section class="card">
@@ -110,6 +116,7 @@
         <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/sunday-cohort.md">Sunday Cohort template</a></li>
         <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/thursday-venture-cafe.md">Thursday Venture Café template</a></li>
         <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/SKOOL_BOARD_SPEC.md">Spec: Skool board posts</a></li>
+        <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/TECH_POST_SPEC.md">Spec: writing a tech post</a></li>
         <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/skool-board-posts.md">All 20 Skool board posts</a></li>
         <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/POST_LOG.md">Post log with results</a></li>
       </ul>
@@ -190,10 +197,10 @@ Coming along? Comment and come say hello 👇
 
 #London #AI #DeliveryPilot`;
 
-    (async () => {
-      const box = document.getElementById('skool');
+    async function showPosts(id, file, md) {
+      const box = document.getElementById(id);
       try {
-        const posts = await (await fetch('recurring/skool-posts.json')).json();
+        const posts = await (await fetch('recurring/' + file)).json();
         box.textContent = '';
         posts.forEach(x => {
           const d = document.createElement('details'), s = document.createElement('summary');
@@ -204,8 +211,10 @@ Coming along? Comment and come say hello 👇
           const a = document.createElement('a'); a.href = x.url; a.textContent = 'Open on Skool';
           d.append(s, pre, a); box.append(d);
         });
-      } catch { box.innerHTML = '<a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/skool-board-posts.md">See the posts on GitHub</a>'; }
-    })();
+      } catch { box.innerHTML = `<a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/${md}">See the posts on GitHub</a>`; }
+    }
+    showPosts('skool', 'skool-posts.json', 'skool-board-posts.md');
+    showPosts('rca', 'rca-posts.json', 'rca-posts.md');
 
     document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent); b.textContent = 'Copied'; }

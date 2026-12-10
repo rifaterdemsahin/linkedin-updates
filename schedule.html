@@ -57,7 +57,7 @@
   <script>
     const fmt = (d, o) => new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', ...o }).format(new Date(d + 'T00:00:00Z'));
     const el = (t, p = {}, ...kids) => { const e = Object.assign(document.createElement(t), p); e.append(...kids); return e; };
-    const ICON = { 'Sunday Cohort': '🌐', 'Venture Café London': '🏢', 'Skool board': '📌' };
+    const ICON = { 'Sunday Cohort': '🌐', 'Venture Café London': '🏢', 'Skool board': '📌', 'Tech: RCA': '🔧' };
     (async () => {
       const months = document.getElementById('months');
       let rows;

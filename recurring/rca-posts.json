@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2026-12-17",
+  "title": "RCA: The 5 Whys",
+  "url": "https://www.skool.com/delivery-pilot-8938/about",
+  "status": "scheduled",
+  "text": "\"The server crashed because it ran out of memory.\" That is not a root cause. That is only the first why.\n\nRCA means Root Cause Analysis: finding out why something really failed, so it does not fail again. The simplest method is the 5 Whys. Keep asking until you reach something you can change.\n\nThe trap is stopping at the first comfortable answer. AI can help, if you tell it to push back.\n\n🤖 Try this prompt:\n\"Here is our incident: [describe it]. Take me through the 5 Whys, one at a time. Ask for evidence at each step, and challenge me if I blame a person.\"\n\nYou bring the facts. AI brings the awkward questions.\n\nPractise it with us: https://www.skool.com/delivery-pilot-8938/about\n\nWhen was your first answer the wrong one? 👇\n\n#RootCauseAnalysis #AI #DeliveryPilot"
+ },
+ {
+  "date": "2027-01-07",
+  "title": "RCA: The fishbone diagram",
+  "url": "https://www.skool.com/delivery-pilot-8938/about",
+  "status": "scheduled",
+  "text": "Most root cause meetings find the cause that the loudest person already believed in.\n\nThe fishbone diagram fixes that. Write the problem at the head, then draw a bone for each place a cause could hide: people, process, technology, data, environment, suppliers. Nobody gets to skip a bone.\n\nAI is good at filling the bones you would forget.\n\n🤖 Try this prompt:\n\"Our problem: [describe it]. Build a fishbone with six categories. Give three possible causes for each, and say what evidence would confirm it or rule it out.\"\n\nThen cross out everything the evidence does not support. What is left deserves your time.\n\nBuild one with us: https://www.skool.com/delivery-pilot-8938/about\n\nWhich bone does your team always forget? 👇\n\n#RootCauseAnalysis #AI #DeliveryPilot"
+ },
+ {
+  "date": "2027-01-14",
+  "title": "RCA: Start with the timeline",
+  "url": "https://www.skool.com/delivery-pilot-8938/about",
+  "status": "scheduled",
+  "text": "Do not ask why it broke yet. Ask what happened, in order.\n\nGood root cause analysis starts with a timeline. When did it start? When did someone notice? What changed in between? The gap between those times often teaches you more than the failure itself.\n\nReading hours of logs and chat is slow. AI can draft the timeline in minutes.\n\n🤖 Try this prompt:\n\"Build a timeline from these logs and messages. Use UTC. Quote the source line for each entry. Mark every gap longer than ten minutes.\"\n\nTwo rules: remove secrets and customer data first, and check each entry against its source. AI can invent a tidy story.\n\nLearn it with us: https://www.skool.com/delivery-pilot-8938/about\n\nHow long does your team take to agree on what happened? 👇\n\n#RootCauseAnalysis #AI #DeliveryPilot"
+ },
+ {
+  "date": "2027-01-21",
+  "title": "RCA: What changed?",
+  "url": "https://www.skool.com/delivery-pilot-8938/about",
+  "status": "scheduled",
+  "text": "It worked yesterday. So what changed?\n\nThat is one of the fastest questions in root cause analysis. Compare four things: where it fails and where it does not, when it started and when it was fine. The cause has to explain all four.\n\nIf your theory explains why London is down but not why Manchester is up, you do not have it yet.\n\n🤖 Try this prompt:\n\"Here is what is failing and what is not: [list]. Here is everything that changed: [list]. Score each change on how well it explains both sides.\"\n\nDeployments are the easy suspects. Ask about expired certificates, data and traffic too.\n\nSharpen this skill with us: https://www.skool.com/delivery-pilot-8938/about\n\nWhat was the strangest change that broke something for you? 👇\n\n#RootCauseAnalysis #AI #DeliveryPilot"
+ },
+ {
+  "date": "2027-01-28",
+  "title": "RCA: The fault tree",
+  "url": "https://www.skool.com/delivery-pilot-8938/about",
+  "status": "scheduled",
+  "text": "Some failures need two things to go wrong at once. The 5 Whys will miss them.\n\nA fault tree catches them. Put the failure at the top and ask what could cause it. Then, for each branch: does it need this OR that, or this AND that? Keep going until you reach something you can check.\n\nThe ANDs matter most. Break one of them and the failure cannot happen that way again.\n\n🤖 Try this prompt:\n\"Build a fault tree for: [failure]. Use AND and OR gates. Then list the smallest combinations that would cause it, and the cheapest one to prevent.\"\n\nAI drafts the tree. Your engineers prune it.\n\nGrow your skills with us: https://www.skool.com/delivery-pilot-8938/about\n\nHave you seen two small faults make one big outage? 👇\n\n#RootCauseAnalysis #AI #DeliveryPilot"
+ },
+ {
+  "date": "2027-02-04",
+  "title": "RCA: Blameless by design",
+  "url": "https://www.skool.com/delivery-pilot-8938/about",
+  "status": "scheduled",
+  "text": "\"Human error\" is not a root cause. It is where the real question starts.\n\nIf one tired person can take down production with one command, the problem is that the system let them. Ask what made the mistake easy, and why nothing caught it.\n\nPeople hide the truth when they expect blame. No truth, no root cause.\n\n🤖 Try this prompt:\n\"Rewrite this incident report without blame. Replace each name with a role. Wherever it blames a person, ask what the system made easy, unclear or impossible to see.\"\n\nRun it on your last report. You may be surprised by how much blame was hiding in it.\n\nJoin a community where it is safe to share what broke: https://www.skool.com/delivery-pilot-8938/about\n\nDoes your team feel safe saying \"that was me\"? 👇\n\n#RootCauseAnalysis #AI #DeliveryPilot"
+ },
+ {
+  "date": "2027-02-11",
+  "title": "RCA: There is rarely just one cause",
+  "url": "https://www.skool.com/delivery-pilot-8938/about",
+  "status": "scheduled",
+  "text": "The biggest myth about root cause analysis is in its name. There is rarely one root.\n\nPicture slices of Swiss cheese. Each safeguard has holes. A disaster gets through when the holes line up: the missing test, the quiet alert, the rushed review. Close any one and you break the chain.\n\nSo stop hunting for the cause. Map the contributing factors.\n\n🤖 Try this prompt:\n\"List every safeguard that could have stopped this incident: [describe it]. For each one, say whether it was missing, failed or was bypassed, and rank them by how cheap they are to fix.\"\n\nOften the cheapest fix is not where everyone is looking.\n\nThink it through with us: https://www.skool.com/delivery-pilot-8938/about\n\nWhich of your safeguards has the biggest hole? 👇\n\n#RootCauseAnalysis #AI #DeliveryPilot"
+ },
+ {
+  "date": "2027-02-18",
+  "title": "RCA: Prove yourself wrong",
+  "url": "https://www.skool.com/delivery-pilot-8938/about",
+  "status": "scheduled",
+  "text": "The most dangerous moment in an outage is when someone says \"I know what this is\".\n\nFrom then on, everyone looks for proof that they are right. Good root cause analysis does the opposite. Write down several theories and try to kill each one.\n\nWhichever theory survives is the one to act on.\n\n🤖 Try this prompt:\n\"Here are the symptoms: [list]. Give me five different explanations. For each one, name the quickest test that would prove it wrong. Do not tell me which you prefer.\"\n\nThat last line matters. An AI that picks a favourite will anchor you, just like a confident colleague.\n\nTest your thinking with us: https://www.skool.com/delivery-pilot-8938/about\n\nWhen were you certain, and wrong? 👇\n\n#RootCauseAnalysis #AI #DeliveryPilot"
+ },
+ {
+  "date": "2027-02-25",
+  "title": "RCA: When the AI is what failed",
+  "url": "https://www.skool.com/delivery-pilot-8938/about",
+  "status": "scheduled",
+  "text": "Your AI agent gave a customer the wrong answer. \"The model hallucinated\" is not a root cause.\n\nIt is the new \"human error\". Walk the chain instead:\n\n🔎 Retrieval: did it get the right documents?\n📝 Prompt: was the instruction clear?\n🔧 Tools: did a call fail without anyone noticing?\n🧪 Evals: why did no test catch it?\n👤 Oversight: who could have stopped it?\n\n🤖 Try this prompt:\n\"Here is the full trace of a bad AI answer. Find the first step where it went wrong, quote it, and write a test that would have caught it.\"\n\nEvery failure becomes a test. That is how agents get better.\n\nLearn to pilot them with us: https://www.skool.com/delivery-pilot-8938/about\n\nWhere do your AI systems break first? 👇\n\n#RootCauseAnalysis #AI #DeliveryPilot"
+ },
+ {
+  "date": "2027-03-04",
+  "title": "RCA: Make the fix stick",
+  "url": "https://www.skool.com/delivery-pilot-8938/about",
+  "status": "scheduled",
+  "text": "Your root cause analysis is worthless if the action says \"be more careful\".\n\nStrong fixes change the system. Weak fixes ask people to remember. From strongest to weakest:\n\n💪 Remove the hazard\n🤖 Automate the check\n🚧 Add a guardrail\n🔔 Add an alert\n📄 Write a document\n\nEvery action needs an owner, a date and a way to prove it worked.\n\n🤖 Try this prompt:\n\"Here are our actions from an incident: [list]. Rate each one strong or weak. Rewrite the weak ones so they would work even if everyone forgot.\"\n\nThen look at your last ten incidents together. The cause that keeps coming back is your roadmap.\n\nBuild fixes that last with us: https://www.skool.com/delivery-pilot-8938/about\n\nWhat is the best fix you ever shipped? 👇\n\n#RootCauseAnalysis #AI #DeliveryPilot"
+ }
+]

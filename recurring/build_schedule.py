@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Rebuild SCHEDULE.md and recurring/schedule.json from POST_LOG.md and skool-posts.json.
+"""Rebuild SCHEDULE.md and recurring/schedule.json from POST_LOG.md, skool-posts.json and rca-posts.json.
 
-Run after changing either file: python3 recurring/build_schedule.py
+Run after changing any of them: python3 recurring/build_schedule.py
 """
 import json
 import re
@@ -28,9 +28,10 @@ for line in (HERE / "POST_LOG.md").read_text().splitlines():
                      title=f"For the event on {event:%a} {event.day} {event:%b}",
                      status=c[2], url=url[1] if url else ""))
 
-for p in json.loads((HERE / "skool-posts.json").read_text()):
-    rows.append(dict(date=p["date"], time="08:30", task="Skool board", title=p["title"],
-                     status=p["status"], url=p["url"]))
+for name, task in [("skool-posts.json", "Skool board"), ("rca-posts.json", "Tech: RCA")]:
+    for p in json.loads((HERE / name).read_text()):
+        rows.append(dict(date=p["date"], time="08:30", task=task, title=p["title"],
+                         status=p["status"], url=p["url"]))
 
 rows.sort(key=lambda r: r["date"])
 days = [r["date"] for r in rows if r["status"] != "skipped"]

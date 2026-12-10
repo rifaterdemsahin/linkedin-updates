@@ -7,8 +7,8 @@ Bring Erdem's LinkedIn network to the [Delivery Pilot Skool board](https://www.s
 ## When posts go out
 
 - 8:30am London time, on an **empty date**: a day with nothing in LinkedIn's Scheduled tab.
-- Tuesdays and Fridays belong to RT-01 and RT-02, so RT-03 uses Mondays and Wednesdays.
-- At most one post a day, and at most four a week across all tasks.
+- Tuesdays and Fridays belong to RT-02 and RT-01, so RT-03 uses Mondays and Wednesdays.
+- At most one post a day across all tasks. Thursdays belong to RT-04, so a full week is five posts.
 - Time-limited news goes first, before its deadline.
 - LinkedIn accepts dates about three months ahead. See [SPEC.md](SPEC.md).
 

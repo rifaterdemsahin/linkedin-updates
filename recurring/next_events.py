@@ -20,7 +20,8 @@ EVENTS = [
     dict(id="RT-02", name="Thursday Venture Café", weekday=3, start=time(18, 0), lead=2,
          eid="0b7a94dd85394a6eae8f552bfa205780",
          skip={date(2026, 12, 24): "no gathering listed by Venture Café London",
-               date(2026, 12, 31): "no gathering listed by Venture Café London"}),
+               date(2026, 12, 31): "no gathering listed by Venture Café London",
+               date(2027, 2, 11): "no gathering listed by Venture Café London"}),
 ]
 
 

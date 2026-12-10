@@ -6,7 +6,9 @@ Every week, tell Erdem's LinkedIn network (30,560 followers on 10 Dec 2026) abou
 
 ## Why this needs a routine
 
-LinkedIn can schedule a post for a later date but has no "repeat weekly" option. Each week's post must be scheduled separately.
+LinkedIn can schedule a post for a later date but has no "repeat weekly" option, so each post is scheduled separately. It also rejects dates more than about three months ahead: on 10 Dec 2026 it took 9 March and refused 12 March. A refused date **silently resets to today**, so always read the "Posting at..." line before confirming.
+
+Posts can be queued in bulk up to that limit. Erdem approved a run through 17 April 2027; see the [post log](POST_LOG.md) for what is queued. After a bulk run the weekly job is only to check that queued events are still on, and delete any that are cancelled.
 
 ## Procedure
 

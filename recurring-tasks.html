@@ -66,6 +66,7 @@
 
     <section class="card">
       <h2>Monday routine, about 10 minutes</h2>
+      <p class="muted" style="margin-bottom:.8rem">If the week is already scheduled in the log below, only do steps 1 and 2. Delete the queued post if the event is off.</p>
       <ol>
         <li>Check Thursday is on the <a href="https://community.venturecafelondon.org/?lang=en">Venture Café London listing</a>, and note its theme and event link. Not listed means skip the week.</li>
         <li>Check Sunday is on the <a href="https://www.skool.com/delivery-pilot-8938/calendar">Skool calendar</a>.</li>
@@ -83,9 +84,11 @@
         <thead><tr><th>Event</th><th>Task</th><th>Status</th></tr></thead>
         <tbody>
           <tr><td>Thu 10 Dec 2026</td><td>Venture Café London</td><td><span class="ok">Posted</span> 10 Dec · <a href="https://www.linkedin.com/feed/update/urn:li:share:7536739461204983808/">view post</a></td></tr>
-          <tr><td>Sun 13 Dec 2026</td><td>Sunday Cohort</td><td><span class="ok">Scheduled</span> for Fri 11 Dec, 8:30am</td></tr>
-          <tr><td>Thu 17 Dec 2026</td><td>Venture Café London</td><td>Drafted. Last gathering of 2026</td></tr>
-          <tr><td>Thu 24 and 31 Dec 2026</td><td>Venture Café London</td><td><span class="skip">Skip</span>: no gathering listed</td></tr>
+          <tr><td>Sundays, 13 Dec to 7 Mar</td><td>Sunday Cohort</td><td><span class="ok">Scheduled</span>: 13 posts, Fridays 8:30am</td></tr>
+          <tr><td>Thursdays 17 Dec; 7, 14, 21, 28 Jan; 4, 18, 25 Feb</td><td>Venture Café London</td><td><span class="ok">Scheduled</span>: 8 posts, Tuesdays 8:30am</td></tr>
+          <tr><td>Thu 24 and 31 Dec; 11 Feb</td><td>Venture Café London</td><td><span class="skip">Skip</span>: no gathering listed</td></tr>
+          <tr><td>Sundays, 14 Mar to 18 Apr</td><td>Sunday Cohort</td><td><span class="skip">To schedule</span> from 18 Jan. LinkedIn allows three months ahead</td></tr>
+          <tr><td>Thursdays, 4 Mar to 15 Apr</td><td>Venture Café London</td><td><span class="skip">To schedule</span> once Venture Café lists them</td></tr>
         </tbody>
       </table></div>
     </section>
@@ -108,7 +111,7 @@
     const BASE = 'https://www.skool.com/delivery-pilot-8938/calendar';
     const EVENTS = {
       sun: { name: 'Sunday Cohort', day: 0, h: 13, m: 30, time: '1:30–2:30pm', eid: 'da952abc91c44fc780bcdee41f3f57b7', skip: [] },
-      thu: { name: 'Venture Café London', day: 4, h: 18, m: 0, time: '6–9pm', eid: '0b7a94dd85394a6eae8f552bfa205780', skip: ['2026-12-24', '2026-12-31'] },
+      thu: { name: 'Venture Café London', day: 4, h: 18, m: 0, time: '6–9pm', eid: '0b7a94dd85394a6eae8f552bfa205780', skip: ['2026-12-24', '2026-12-31', '2027-02-11'] },
     };
     const LEAD_DAYS = 2;
 

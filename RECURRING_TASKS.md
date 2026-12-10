@@ -9,6 +9,10 @@ Posts that go out on [Erdem's LinkedIn](https://www.linkedin.com/in/rifaterdemsa
 
 Post times are a starting proposal. Change them in `recurring/next_events.py` and in this table.
 
+## Current run: to 17 April 2027
+
+On 10 Dec 2026, 21 posts were queued in LinkedIn: Sunday Cohorts to 7 March and Venture Café gatherings to 25 February. For weeks already queued, only do the checks below. From 18 January 2027, queue the rest ([post log](recurring/POST_LOG.md)).
+
 ## Weekly checklist
 
 **Monday (covers both posts, about 10 minutes)**

@@ -19,6 +19,7 @@
 | 📘 **Contracting Playbook** | Complete 4-pillar execution manual (Land, Train, Adapt, Secure) with copyable scripts | [https://rifaterdemsahin.github.io/linkedin-updates/playbook.html](https://rifaterdemsahin.github.io/linkedin-updates/playbook.html) |
 | 👥 **Scored Profiles** | 5-dimension algorithmic scoring engine evaluating exported CVs & benchmark profiles | [https://rifaterdemsahin.github.io/linkedin-updates/profiles.html](https://rifaterdemsahin.github.io/linkedin-updates/profiles.html) |
 | 💡 **2026 Skills Gaps** | Forensic audit across reasoning tokens, Evals CI/CD, multi-agent swarms, and vLLM | [https://rifaterdemsahin.github.io/linkedin-updates/skills-gaps.html](https://rifaterdemsahin.github.io/linkedin-updates/skills-gaps.html) |
+| 🔁 **Recurring Tasks** | Weekly LinkedIn posts for the Sunday Cohort and Venture Café London | [https://rifaterdemsahin.github.io/linkedin-updates/recurring-tasks.html](https://rifaterdemsahin.github.io/linkedin-updates/recurring-tasks.html) |
 | ✅ **Interactive Todos** | Browser-persisted (`localStorage`) transformation task board with progress bar | [https://rifaterdemsahin.github.io/linkedin-updates/todos.html](https://rifaterdemsahin.github.io/linkedin-updates/todos.html) |
 
 ---
@@ -114,6 +115,7 @@ Weekly posts promoting the Sunday Cohort and the Thursday Venture Café London m
 ├── playbook.html              # 📘 Strategic Contracting Playbook (Interactive HTML)
 ├── profiles.html              # 👥 Scored Profiles & Benchmark Engine
 ├── skills-gaps.html           # 💡 2026 AI Skills Gap Matrix & Bridge Strategy
+├── recurring-tasks.html       # 🔁 Recurring LinkedIn Tasks page
 ├── todos.html                 # ✅ Interactive Task Management Board
 ├── nav.js                     # 🌐 Shared Navigation & Global Search (Ctrl+K)
 ├── nav.css                    # 🎨 Shared Navigation & Modal Styling

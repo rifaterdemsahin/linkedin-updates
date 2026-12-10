@@ -51,14 +51,14 @@ Erdem approves the final text and time before anything is scheduled. An agent ne
 
 1. Open <https://www.linkedin.com/feed/?shareActive=true>. The composer opens.
 2. Check it says **Erdem Sahin** (not a company page) and **Post to Anyone**.
-3. Paste the text. Add the event image with the picture icon if wanted.
+3. Click on the "Share your thoughts" line itself (the blank space below it does not take focus) and paste the text. Add the event image with the picture icon if wanted.
 4. Click the **clock icon** beside Post.
 5. Set the date and time. The date box is **month/day/year**: 11 December is `12/11/2026`.
 6. Read the "Posting at..." line to confirm, then click **Confirm**.
 7. Click **Schedule**.
 8. Reopen the clock icon and check the post under the **Scheduled** tab.
 
-Steps 1–6 up to Confirm were checked on 10 Dec 2026. Steps 7–8 follow LinkedIn's usual flow and have not been run yet.
+All steps were run on 10 Dec 2026. To post immediately, skip steps 4–8 and click **Post**.
 
 ### 6. Log it
 

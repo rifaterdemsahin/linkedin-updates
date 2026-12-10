@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recurring LinkedIn Tasks | LinkedIn OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="nav.css">
+  <style>
+    :root { --bg:#090d16; --card-bg:rgba(18,24,38,.88); --card-border:rgba(255,255,255,.08); --accent-blue:#38bdf8; --accent-emerald:#10b981; --accent-amber:#f59e0b; --text-main:#f1f5f9; --text-muted:#94a3b8; --code-bg:#030712; --radius:14px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text-main); font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif; line-height:1.6; min-height:100vh; padding:1.5rem 1.5rem 5rem; }
+    .container { max-width:1080px; margin:0 auto; }
+    a { color:var(--accent-blue); }
+    .card { background:var(--card-bg); border:1px solid var(--card-border); border-radius:var(--radius); padding:1.5rem; margin-bottom:1.5rem; }
+    h1 { font-size:2rem; font-weight:800; letter-spacing:-.02em; line-height:1.2; margin-bottom:.5rem; }
+    h2 { font-size:1.25rem; margin-bottom:.9rem; }
+    .muted { color:var(--text-muted); }
+    .scroll { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.92rem; }
+    th, td { text-align:left; padding:.65rem .75rem; border-bottom:1px solid var(--card-border); vertical-align:top; }
+    th { color:var(--text-muted); font-weight:600; white-space:nowrap; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr)); gap:1.5rem; margin-bottom:1.5rem; }
+    .grid .card { margin:0; min-width:0; }
+    pre { background:var(--code-bg); border:1px solid var(--card-border); border-radius:10px; padding:1rem; margin:1rem 0; white-space:pre-wrap; overflow-wrap:anywhere; font-family:'JetBrains Mono',monospace; font-size:.8rem; }
+    button { background:var(--accent-emerald); color:#04120c; border:0; border-radius:8px; padding:.55rem 1rem; font:inherit; font-weight:700; font-size:.88rem; cursor:pointer; }
+    .search-close-btn { background:transparent; color:var(--text-muted); }
+    ol, ul { padding-left:1.3rem; } li { margin-bottom:.45rem; }
+    .skip { color:var(--accent-amber); font-weight:600; }
+    .ok { color:var(--accent-emerald); font-weight:600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div id="shared-nav-container"></div>
+
+    <header class="card">
+      <h1>🔁 Recurring LinkedIn Tasks</h1>
+      <p class="muted">Two posts every week: the Sunday Cohort, and the Thursday meetup at Venture Café London. All times are London time.</p>
+    </header>
+
+    <section class="card">
+      <h2>Coming up</h2>
+      <div class="scroll"><table>
+        <thead><tr><th>Event</th><th>When</th><th>Post goes out</th><th>Skool link</th></tr></thead>
+        <tbody id="upcoming"></tbody>
+      </table></div>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>🌐 Sunday Cohort (RT-01)</h2>
+        <p class="muted">Sundays 1:30–2:30pm, online, recorded. Post goes out Friday 8:30am.</p>
+        <pre id="post-sun"></pre>
+        <button data-copy="post-sun">Copy post</button>
+      </section>
+      <section class="card">
+        <h2>🏢 Thursday at Venture Café London (RT-02)</h2>
+        <p class="muted">Thursdays 6–9pm, 1 Triton Square. Post goes out Tuesday 8:30am.</p>
+        <pre id="post-thu"></pre>
+        <button data-copy="post-thu">Copy post</button>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>Monday routine, about 10 minutes</h2>
+      <ol>
+        <li>Check Thursday is on the <a href="https://community.venturecafelondon.org/?lang=en">Venture Café London listing</a>, and note its theme and event link. Not listed means skip the week.</li>
+        <li>Check Sunday is on the <a href="https://www.skool.com/delivery-pilot-8938/calendar">Skool calendar</a>.</li>
+        <li>Copy each post above, fill in anything in {BRACES}, and change the opening line from last week's.</li>
+        <li>Erdem approves the text and time. Nothing is scheduled without that.</li>
+        <li>Open the <a href="https://www.linkedin.com/feed/?shareActive=true">LinkedIn composer</a>, paste, then use the clock icon. The date box is month/day/year.</li>
+        <li>Click Confirm, then Schedule, and check it under the Scheduled tab.</li>
+        <li>Add a row to the post log.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Post log</h2>
+      <div class="scroll"><table>
+        <thead><tr><th>Event</th><th>Task</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Thu 10 Dec 2026</td><td>Venture Café London</td><td><span class="ok">Posted</span> 10 Dec · <a href="https://www.linkedin.com/feed/update/urn:li:share:7536739461204983808/">view post</a></td></tr>
+          <tr><td>Sun 13 Dec 2026</td><td>Sunday Cohort</td><td><span class="ok">Scheduled</span> for Fri 11 Dec, 8:30am</td></tr>
+          <tr><td>Thu 17 Dec 2026</td><td>Venture Café London</td><td>Drafted. Last gathering of 2026</td></tr>
+          <tr><td>Thu 24 and 31 Dec 2026</td><td>Venture Café London</td><td><span class="skip">Skip</span>: no gathering listed</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="card">
+      <h2>Full documents</h2>
+      <ul>
+        <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/RECURRING_TASKS.md">Task list and checklist</a></li>
+        <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/SPEC.md">Spec: how to run it</a></li>
+        <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/sunday-cohort.md">Sunday Cohort template</a></li>
+        <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/thursday-venture-cafe.md">Thursday Venture Café template</a></li>
+        <li><a href="https://github.com/rifaterdemsahin/linkedin-updates/blob/main/recurring/POST_LOG.md">Post log with results</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <script src="nav.js"></script>
+  <script>
+    // Keep in step with recurring/next_events.py
+    const BASE = 'https://www.skool.com/delivery-pilot-8938/calendar';
+    const EVENTS = {
+      sun: { name: 'Sunday Cohort', day: 0, h: 13, m: 30, time: '1:30–2:30pm', eid: 'da952abc91c44fc780bcdee41f3f57b7', skip: [] },
+      thu: { name: 'Venture Café London', day: 4, h: 18, m: 0, time: '6–9pm', eid: '0b7a94dd85394a6eae8f552bfa205780', skip: ['2026-12-24', '2026-12-31'] },
+    };
+    const LEAD_DAYS = 2;
+
+    // Calendar days are held as UTC midnight so the viewer's time zone never shifts them.
+    const fmt = (d, o) => new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', ...o }).format(d);
+    const short = d => fmt(d, { weekday: 'short', day: 'numeric', month: 'short' });
+    const iso = d => d.toISOString().slice(0, 10);
+    const addDays = (d, n) => new Date(d.getTime() + n * 864e5);
+
+    // Skool's eoid is the event start as a UTC Unix timestamp.
+    function eoid(day, ev) {
+      const utc = day.getTime() + (ev.h * 60 + ev.m) * 6e4;
+      const hour = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', hourCycle: 'h23' }).format(new Date(utc));
+      return (utc - (hour - ev.h) * 36e5) / 1000;
+    }
+    const link = (day, ev) => `${BASE}?eid=${ev.eid}&eoid=${eoid(day, ev)}`;
+
+    const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).map(x => [x.type, x.value]));
+    const today = new Date(Date.UTC(p.year, p.month - 1, p.day));
+
+    function upcoming(ev, n) {
+      let first = addDays(today, (ev.day - today.getUTCDay() + 7) % 7);
+      if (first.getTime() === today.getTime() && +p.hour >= ev.h) first = addDays(first, 7);
+      return Array.from({ length: n }, (_, i) => addDays(first, i * 7));
+    }
+
+    const rows = Object.values(EVENTS).flatMap(ev => upcoming(ev, 4).map(day => ({ ev, day }))).sort((a, b) => a.day - b.day);
+    document.getElementById('upcoming').innerHTML = rows.map(({ ev, day }) => {
+      const skip = ev.skip.includes(iso(day));
+      const post = addDays(day, -LEAD_DAYS);
+      return `<tr><td>${ev.name}</td><td>${short(day)}, ${ev.time}</td><td>${skip ? '<span class="skip">Skip: no gathering listed</span>' : post < today ? 'Slot passed' : short(post) + ', 8:30am'}</td><td>${skip ? '' : `<a href="${link(day, ev)}">Open</a>`}</td></tr>`;
+    }).join('');
+
+    const next = k => upcoming(EVENTS[k], 12).find(d => !EVENTS[k].skip.includes(iso(d)) && addDays(d, -LEAD_DAYS) >= today);
+    const long = d => fmt(d, { day: 'numeric', month: 'long' });
+    const sun = next('sun'), thu = next('thu');
+    document.getElementById('post-sun').textContent = `What could you ship with AI if you had an hour of live feedback every Sunday?
+
+Every Sunday the Delivery Pilot community meets online for an hour. Bring something you are building with AI, or something you are stuck on, and get live feedback.
+
+📅 Sunday ${long(sun)}, 1:30–2:30pm (London time)
+🌐 Online, everyone invited
+📹 Recorded
+
+New here? Join first: https://www.skool.com/delivery-pilot-8938/about
+Already a member? ${link(sun, EVENTS.sun)}
+
+What are you building this weekend? 👇
+
+#AI #DeliveryPilot #AgenticAI`;
+    document.getElementById('post-thu').textContent = `Building something with AI in London? You do not have to do it alone.
+
+Delivery Pilot meets every Thursday at Venture Café London, to talk with people building with AI and swap what we are learning. Pub after. 🍻
+
+This week's Venture Café theme: {THEME}
+
+📅 Thursday ${long(thu)}, 6–9pm
+📍 1 Triton Square, London NW1 3BF (near Warren Street)
+🎟️ Register: {VENTURE CAFÉ EVENT LINK}
+
+Delivery Pilot members: ${link(thu, EVENTS.thu)}
+Not a member yet? https://www.skool.com/delivery-pilot-8938/about
+
+Coming along? Comment and come say hello 👇
+
+#London #AI #DeliveryPilot`;
+
+    document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent); b.textContent = 'Copied'; }
+      catch { b.textContent = 'Select the text and copy it'; }
+      setTimeout(() => b.textContent = 'Copy post', 2000);
+    }));
+  </script>
+</body>
+</html>
